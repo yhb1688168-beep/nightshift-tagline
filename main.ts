@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Nightshift counts every real x402 payment on-chain — and publishes its corrections too.";
+  "Nightshift measures every real x402 payment on-chain — and publishes its corrections too.";
 const MAX_CHARS = 100;
 
 const line = LINE.trim();
